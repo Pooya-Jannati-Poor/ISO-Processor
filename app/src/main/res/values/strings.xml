@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ISO Proccessor</string>
+    <string name="fields">فیلدهای پیام:</string>
+    <string name="generate_iso">ساخت پیام ISO</string>
+    <string name="card_number_hint">شماره کارت (16 رقم)</string>
+    <string name="amount_hint">مبلغ</string>
+    <string name="raw_generated_iso">پیام کامل ISO (قابل کپی):</string>
+</resources>
